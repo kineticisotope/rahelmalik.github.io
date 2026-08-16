@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rahel Malik — personal profile, education and teaching journey.">
+<title>Rahel Malik — Personal Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#050608;--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.085);
+ --line:rgba(255,255,255,.13);--gold:#d7b56b;--gold2:#f1d79f;
+ --white:#f7f6f2;--muted:#a4a8b0;--blue:#7f9ed1;--max:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:
+radial-gradient(circle at 15% 10%,rgba(126,158,209,.10),transparent 28%),
+radial-gradient(circle at 85% 35%,rgba(215,181,107,.11),transparent 30%),
+radial-gradient(circle at 45% 100%,rgba(164,105,144,.07),transparent 28%);z-index:-2}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");z-index:20}
+.container{width:min(calc(100% - 36px),var(--max));margin:auto}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.025));border:1px solid var(--line);box-shadow:0 24px 80px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+/* NAV */
+.nav{position:fixed;top:16px;left:0;right:0;z-index:100}
+.navbar{height:62px;border-radius:22px;padding:0 18px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:"Playfair Display",serif;font-size:19px;letter-spacing:.04em}
+.brand b{color:var(--gold);font-weight:600}
+.navlinks{display:flex;gap:22px;font-size:12px;color:#bfc2c9}
+.navlinks a{transition:.25s}.navlinks a:hover{color:#fff}
+.navconnect{border:1px solid rgba(215,181,107,.45);color:var(--gold2);padding:9px 14px;border-radius:999px;font-size:11px;font-weight:700}
+/* HERO */
+.hero{min-height:100vh;padding:120px 0 70px;display:grid;place-items:center;position:relative}
+.heroGrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:65px;align-items:center}
+.heroCopy{padding-left:15px}
+.eyebrow{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+h1{font-family:"Playfair Display",serif;font-size:clamp(60px,8vw,105px);font-weight:600;line-height:.92;letter-spacing:-.055em;margin:22px 0}
+.heroLead{font-family:"Playfair Display",serif;font-size:22px;color:#e3e3e1;max-width:590px}
+.heroLead em{color:var(--gold2)}
+.heroText{color:var(--muted);font-size:15px;max-width:620px;margin-top:18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 18px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;transition:.25s}
+.btn:hover{transform:translateY(-3px);border-color:rgba(215,181,107,.55)}
+.btn.primary{background:linear-gradient(135deg,#f0d18e,#b88939);color:#101116;border:none}
+.heroVisual{position:relative;min-height:620px}
+.orb{position:absolute;width:440px;height:440px;border-radius:50%;right:8%;top:7%;background:radial-gradient(circle at 38% 32%,rgba(215,181,107,.28),rgba(126,158,209,.08) 48%,transparent 70%);filter:blur(3px)}
+.photoCard{position:absolute;right:7%;top:4%;width:min(78%,430px);height:560px;border-radius:220px 220px 28px 28px;overflow:hidden}
+.photoCard img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.72) contrast(1.05)}
+.photoCard:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.48))}
+.photoFrame{position:absolute;inset:18px -16px -16px 16px;border:1px solid rgba(215,181,107,.45);border-radius:220px 220px 28px 28px}
+.floating{position:absolute;z-index:3;border-radius:20px;padding:18px 20px}
+.statBox{right:0;bottom:62px;width:220px}.statBox strong{display:block;font-family:"Playfair Display",serif;font-size:38px;color:var(--gold2);line-height:1}.statBox span{font-size:11px;color:var(--muted)}
+.miniLabel{left:0;bottom:125px;font-family:"Playfair Display",serif;font-style:italic;font-size:18px;color:#fff}
+/* STATS */
+.stats{margin-top:-35px;position:relative;z-index:5}
+.statGrid{display:grid;grid-template-columns:repeat(4,1fr);border-radius:26px;overflow:hidden}
+.stat{padding:25px 20px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:"Playfair Display",serif;font-size:35px;color:var(--gold2);font-weight:500}.stat p{font-size:11px;color:var(--muted);margin-top:3px}
+/* SECTIONS */
+.section{padding:115px 0}.sectionHead{display:flex;justify-content:space-between;gap:45px;align-items:end;margin-bottom:50px}.sectionHead .title{max-width:760px}
+.number{font-family:"Playfair Display",serif;font-size:13px;color:var(--gold);letter-spacing:.16em}
+h2{font-family:"Playfair Display",serif;font-size:clamp(42px,5.7vw,72px);line-height:1;letter-spacing:-.045em;margin-top:8px}
+.lead{color:var(--muted);max-width:720px;margin-top:15px;font-size:16px}
+.aboutGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.panel{border-radius:28px;padding:34px}.aboutText p{color:#b7bac0;margin-bottom:16px;font-size:15px}
+.aboutText p:first-child:first-letter{font-family:"Playfair Display";font-size:64px;float:left;line-height:.75;padding:8px 8px 0 0;color:var(--gold)}
+.factList{display:grid;gap:0}.fact{display:flex;justify-content:space-between;gap:15px;padding:16px 0;border-bottom:1px solid var(--line);font-size:12px}.fact span{color:var(--muted)}.fact b{text-align:right}
+/* EDUCATION */
+.education{background:linear-gradient(180deg,#07090d,#0a0d12)}
+.timeline{position:relative;margin-top:25px}
+.timeline:before{content:"";position:absolute;left:50%;top:25px;bottom:25px;width:1px;background:linear-gradient(180deg,transparent,var(--gold),rgba(255,255,255,.12),var(--gold),transparent)}
+.edu{width:calc(50% - 35px);margin-bottom:32px;position:relative}
+.edu:nth-child(odd){margin-right:auto}.edu:nth-child(even){margin-left:auto}
+.edu:after{content:"";position:absolute;top:28px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(215,181,107,.08),0 0 30px rgba(215,181,107,.35)}
+.edu:nth-child(odd):after{right:-42px}.edu:nth-child(even):after{left:-42px}
+.eduCard{padding:28px;border-radius:25px}
+.eduYear{font-size:10px;color:var(--gold2);letter-spacing:.18em;text-transform:uppercase}
+.edu h3{font-family:"Playfair Display",serif;font-size:29px;line-height:1.05;margin:8px 0}
+.eduCourse{color:#d5d8de;font-weight:700;font-size:12px}.edu p{color:var(--muted);font-size:13px;margin-top:12px}.result{display:inline-block;margin-top:14px;border:1px solid rgba(215,181,107,.24);color:var(--gold2);padding:5px 9px;border-radius:999px;font-size:10px}
+/* EXPERIENCE */
+.expGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.exp{padding:28px;border-radius:26px;min-height:250px;position:relative;overflow:hidden}
+.exp:before{content:"";position:absolute;width:180px;height:180px;right:-80px;top:-80px;border-radius:50%;background:rgba(215,181,107,.08)}
+.exp:nth-child(2):before{background:rgba(126,158,209,.09)}.exp:nth-child(3):before{background:rgba(132,175,143,.09)}.exp:nth-child(4):before{background:rgba(177,122,151,.09)}
+.exp small{color:var(--gold2);font-size:10px;letter-spacing:.18em}.exp h3{font-family:"Playfair Display";font-size:30px;line-height:1;margin:8px 0 2px}.role{font-size:11px;color:#d2d5da;font-weight:700}.exp p{color:var(--muted);font-size:13px;margin-top:15px}.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.pill{padding:5px 8px;border-radius:999px;border:1px solid var(--line);font-size:9px;color:#d9dce1}
+.private{margin-top:18px;border-radius:26px;padding:28px}.private h3{font-family:"Playfair Display";font-size:30px}.private p{color:var(--muted);font-size:13px;margin-top:7px}
+/* SKILLS */
+.skillGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{padding:28px;border-radius:26px;min-height:245px}.skill h3{font-family:"Playfair Display";font-size:31px}.skill p{font-size:13px;color:var(--muted);margin-top:8px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.tags span{padding:6px 8px;border:1px solid var(--line);border-radius:999px;font-size:9px;color:#cdd1d8}
+/* INTERESTS */
+.interestGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.interest{padding:28px 20px;text-align:center;border-radius:25px}.icon{font-size:25px;color:var(--gold2);margin-bottom:8px}.interest h3{font-family:"Playfair Display";font-size:27px}.interest p{font-size:12px;color:var(--muted);margin-top:5px}
+/* CONTACT */
+.contactWrap{position:relative}.contactPanel{border-radius:30px;padding:38px}.contactGrid{display:grid;grid-template-columns:1fr 1.2fr;gap:45px;align-items:end}.contactLinks{display:grid;grid-template-columns:1fr 1fr;gap:10px}.contactLink{display:flex;align-items:center;gap:13px;padding:16px;border-radius:18px;transition:.25s}.contactLink:hover{transform:translateY(-2px);border-color:rgba(215,181,107,.45)}.contactIcon{width:35px;height:35px;display:grid;place-items:center;border-radius:12px;background:rgba(215,181,107,.12);color:var(--gold2);font-weight:700}.contactLink span{display:block;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}.contactLink b{font-size:12px}.contactNote{font-family:"Playfair Display";font-size:32px;line-height:1.15}.contactNote em{color:var(--gold2)}
+footer{padding:30px 0;color:#777d87;font-size:10px}.foot{display:flex;justify-content:space-between}
+/* animation */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .75s ease,transform .75s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){
+ .navlinks{display:none}.heroGrid,.aboutGrid,.contactGrid{grid-template-columns:1fr;gap:35px}.heroVisual{min-height:540px}.photoCard{right:5%;width:78%;height:500px}.miniLabel{left:0}.statBox{right:0}.statGrid{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line)}.sectionHead{display:block}.expGrid,.skillGrid{grid-template-columns:1fr}.interestGrid{grid-template-columns:1fr 1fr}.contactLinks{grid-template-columns:1fr}.timeline:before{left:13px}.edu,.edu:nth-child(even),.edu:nth-child(odd){width:calc(100% - 35px);margin-left:35px;margin-right:0}.edu:after,.edu:nth-child(odd):after,.edu:nth-child(even):after{left:-28px;right:auto}
+}
+@media(max-width:560px){
+ .container{width:min(calc(100% - 26px),var(--max))}.nav{top:8px}.navbar{height:56px}.navconnect{padding:8px 10px}.hero{padding-top:100px}.heroCopy{padding-left:0}.heroVisual{min-height:500px}.photoCard{height:440px}.statBox{bottom:15px;width:185px}.miniLabel{bottom:90px}.stat b{font-size:29px}.section{padding:80px 0}.interestGrid{grid-template-columns:1fr}.contactPanel{padding:24px}.contactNote{font-size:27px}.foot{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+<div class="container navbar glass">
+<a class="brand" href="#home">RAHEL <b>MALIK</b></a>
+<div class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#interests">Interests</a></div>
+<a class="navconnect" href="#contact">Connect ↘</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="container heroGrid">
+<div class="heroCopy reveal">
+<div class="eyebrow">Educator · Tutor · Trainer · Personal Profile</div>
+<h1>Rahel<br><span style="color:var(--gold2)">Malik.</span></h1>
+<p class="heroLead">A personal story of <em>learning, teaching</em> and the people who made the journey meaningful.</p>
+<p class="heroText">From Fenchuganj, Sylhet. I teach across academic subjects, Spoken English, IELTS and basic computer skills while continuing to learn, communicate and grow.</p>
+<div class="actions"><a class="btn primary" href="#education">Explore My Journey →</a><a class="btn" href="#contact">Connect With Me</a></div>
+</div>
+<div class="heroVisual reveal">
+<div class="orb"></div>
+<div class="photoCard glass"><img src="rahel.jpg" alt="Rahel Malik"></div>
+<div class="photoFrame"></div>
+<div class="floating miniLabel glass">A journey worth remembering.</div>
+<div class="floating statBox glass"><strong>2026</strong><span>Graduation year · BBA in Accounting</span></div>
+</div>
+</div>
+</header>
+
+<section class="stats"><div class="container statGrid glass">
+<div class="stat"><b>2007</b><p>Academic journey began</p></div>
+<div class="stat"><b>2020</b><p>Teaching journey began</p></div>
+<div class="stat"><b>4+</b><p>Highlighted institutions</p></div>
+<div class="stat"><b>2</b><p>Languages · Bengali & English</p></div>
+</div></section>
+
+<section class="section" id="about">
+<div class="container">
+<div class="sectionHead reveal"><div class="number">01 — ABOUT</div><div class="title"><h2>More than a profession.</h2><p class="lead">A personal profile built around education, communication, teaching and the experiences that shaped me.</p></div></div>
+<div class="aboutGrid">
+<div class="panel glass aboutText reveal">
+<p>I’m Rahel Malik, an educator, private tutor and trainer from Fenchuganj, Sylhet. Teaching became an important part of my life through coaching centers, private students, independent batches and specialized training.</p>
+<p>I enjoy communicating with people and creating an environment where students can ask questions, make mistakes and become more confident. My teaching experience includes Science, Accounting, Finance, ICT, English, Spoken English, IELTS, Grammar and basic computer training.</p>
+<p>Communication is one of my strongest personal qualities. I can communicate fluently in Bengali and English, and I enjoy understanding people, convincing through conversation and building genuine connections.</p>
+<p>I may not be a traditional school or college teacher, but the love and respect I have received from students is something I consider deeply meaningful.</p>
+</div>
+<div class="panel glass reveal">
+<div class="factList">
+<div class="fact"><span>Born</span><b>20 December 2001</b></div>
+<div class="fact"><span>From</span><b>Fenchuganj, Sylhet</b></div>
+<div class="fact"><span>Degree</span><b>BBA in Accounting</b></div>
+<div class="fact"><span>College</span><b>Moulvibazar Government College</b></div>
+<div class="fact"><span>Languages</span><b>Bengali · English</b></div>
+<div class="fact"><span>Current focus</span><b>Teaching & Training</b></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section education" id="education">
+<div class="container">
+<div class="sectionHead reveal"><div class="number">02 — EDUCATION</div><div class="title"><h2>The academic journey.</h2><p class="lead">Every institution gave me knowledge, friendships, teachers, challenges and memories that became part of my story.</p></div></div>
+<div class="timeline">
+<article class="edu reveal"><div class="eduCard glass"><div class="eduYear">2007 — 2011</div><h3>Chanpur Government Primary School</h3><div class="eduCourse">Primary Education</div><p>My educational journey began here. These early years built the foundation for everything that followed and introduced me to the simple excitement of learning.</p><span class="result">PSE Result · GPA 5.00</span></div></article>
+<article class="edu reveal"><div class="eduCard glass"><div class="eduYear">2012 — 2017</div><h3>Kasim Ali Government Model High School</h3><div class="eduCourse">Science Background · Secondary Education</div><p>My high-school years were a memorable chapter. I studied Science, spent time with friends, learned from teachers and faced new academic challenges. I still carry many of those memories.</p><span class="result">SSC Result · GPA 4.27</span></div></article>
+<article class="edu reveal"><div class="eduCard glass"><div class="eduYear">2017 — 2019</div><h3>Fenchuganj Government College</h3><div class="eduCourse">Business Studies · Higher Secondary Education</div><p>I completed my HSC here with a Business Studies background. It was a great journey filled with friends, teachers, conversations, laughter and study pressure. I still miss many of those days.</p><span class="result">HSC Result · GPA 4.00</span></div></article>
+<article class="edu reveal"><div class="eduCard glass"><div class="eduYear">2019 — 2026</div><h3>Moulvibazar Government College</h3><div class="eduCourse">BBA in Accounting · Undergraduate Degree</div><p>I completed my graduation here with a BBA in Accounting. The course was designed as a four-year program, while the academic timeline was extended because the education system was disrupted by the COVID-19 pandemic. Completing this chapter in 2026 made the journey especially meaningful.</p><span class="result">Graduated · 2026</span></div></article>
+</div>
+</div>
+</section>
+
+<section class="section" id="experience">
+<div class="container">
+<div class="sectionHead reveal"><div class="number">03 — EXPERIENCE</div><div class="title"><h2>Teaching, one student at a time.</h2><p class="lead">My experience grew through coaching centers, private tuition, batches and specialized language and computer training.</p></div></div>
+<div class="expGrid">
+<article class="exp glass reveal"><small>2020 — Present</small><h3>Avash Coaching Academy</h3><div class="role">Assistant Teacher</div><p>Teaching students across several academic areas and helping them build stronger foundations and confidence.</p><div class="pills"><span class="pill">Science</span><span class="pill">Accounting</span><span class="pill">Finance</span><span class="pill">ICT</span><span class="pill">English</span></div></article>
+<article class="exp glass reveal"><small>2020 — Present</small><h3>Error Solution</h3><div class="role">Teacher</div><p>Working with students across academic subjects and helping them approach difficult topics more clearly.</p><div class="pills"><span class="pill">Science</span><span class="pill">Accounting</span><span class="pill">Finance</span><span class="pill">ICT</span><span class="pill">English</span></div></article>
+<article class="exp glass reveal"><small>2022 — 2024</small><h3>Study Coaching Home</h3><div class="role">Teacher</div><p>A meaningful chapter where I taught Science and English while continuing to grow through close work with students.</p><div class="pills"><span class="pill">Science</span><span class="pill">English</span></div></article>
+<article class="exp glass reveal"><small>Present</small><h3>Dream Score Academy</h3><div class="role">Teacher & Trainer</div><p>Teaching Spoken English and IELTS, together with English Grammar and basic computer skills.</p><div class="pills"><span class="pill">Spoken English</span><span class="pill">IELTS</span><span class="pill">Grammar</span><span class="pill">Basic Computer</span></div></article>
+</div>
+<div class="private glass reveal"><h3>Private & Batch Teaching</h3><p>Alongside coaching centers, I have taught many students independently by visiting their homes and organizing private tuition batches, especially for SSC and HSC students. I have also worked with additional coaching centers that are not all listed here.</p></div>
+</div>
+</section>
+
+<section class="section" id="skills">
+<div class="container">
+<div class="sectionHead reveal"><div class="number">04 — SKILLS</div><div class="title"><h2>Practical strengths.</h2><p class="lead">A combination of teaching experience, communication, language ability and practical technology skills.</p></div></div>
+<div class="skillGrid">
+<div class="skill glass reveal"><h3>Teaching</h3><p>Academic and language teaching developed through coaching, private tutoring and batches.</p><div class="tags"><span>English</span><span>Spoken English</span><span>IELTS</span><span>Grammar</span><span>Science</span><span>Accounting</span><span>Finance</span><span>ICT</span></div></div>
+<div class="skill glass reveal"><h3>Technology</h3><p>Practical computer knowledge for study, office work, training and everyday problem solving.</p><div class="tags"><span>HTML</span><span>MS Word</span><span>MS Excel</span><span>PowerPoint</span><span>Windows</span><span>Troubleshooting</span></div></div>
+<div class="skill glass reveal"><h3>Communication</h3><p>Comfortable communicating with people, building rapport, persuading through conversation and engaging students.</p><div class="tags"><span>Communication</span><span>Persuasion</span><span>Student Engagement</span><span>People Skills</span><span>Confidence Building</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="interests">
+<div class="container">
+<div class="sectionHead reveal"><div class="number">05 — INTERESTS</div><div class="title"><h2>Beyond the classroom.</h2><p class="lead">I enjoy simple things, good company and making memories — especially when there is a holiday and a chance to travel with friends.</p></div></div>
+<div class="interestGrid">
+<div class="interest glass reveal"><div class="icon">✦</div><h3>Traveling</h3><p>My favorite way to spend a holiday is traveling with friends and creating memories together.</p></div>
+<div class="interest glass reveal"><div class="icon">✎</div><h3>Drawing</h3><p>Sometimes I enjoy drawing as a quiet creative escape.</p></div>
+<div class="interest glass reveal"><div class="icon">♫</div><h3>Music</h3><p>Listening to music is one of the simple ways I relax and recharge.</p></div>
+<div class="interest glass reveal"><div class="icon">◇</div><h3>Gaming</h3><p>Playing games from time to time is another way I unwind.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="container contactWrap">
+<div class="contactPanel glass">
+<div class="contactGrid">
+<div class="reveal"><div class="eyebrow">06 — CONNECT</div><h2>Let's stay connected.</h2><p class="lead">One place for the profiles and contact methods where you can find me.</p></div>
+<div class="contactNote reveal">A simple click.<br><em>One connection.</em></div>
+</div>
+<div class="contactLinks" style="margin-top:35px">
+<a class="contactLink glass" href="https://www.instagram.com/kinetic.isotope" target="_blank" rel="noopener"><div class="contactIcon">IG</div><div><span>Instagram</span><b>@kinetic.isotope ↗</b></div></a>
+<a class="contactLink glass" href="https://www.facebook.com/kinetic.isotope" target="_blank" rel="noopener"><div class="contactIcon">f</div><div><span>Facebook</span><b>@kinetic.isotope ↗</b></div></a>
+<a class="contactLink glass" href="mailto:rahelmalik@inbox.ru"><div class="contactIcon">@</div><div><span>Email</span><b>rahelmalik@inbox.ru ↗</b></div></a>
+<!-- Replace the two placeholder links below with your real phone/WhatsApp number when you provide it. -->
+<a class="contactLink glass" href="#contact"><div class="contactIcon">WA</div><div><span>WhatsApp</span><b>Add WhatsApp number →</b></div></a>
+</div>
+</div>
+</div>
+</section>
+
+<footer><div class="container foot"><span>© 2026 Rahel Malik</span><span>Personal Profile · Educator · Tutor · Trainer</span></div></footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
